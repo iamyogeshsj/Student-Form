@@ -2,8 +2,73 @@
 <html>
     <head>
         <title> Student Form </title>
+        <meta charset='UTF-8'>
     </head>
 <body>
+    <style>
+        body{
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: rgb(236, 240, 240);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+
+        }
+        .container{
+            background-color: rgb(255, 255, 255);
+            width: 350px;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        h2{
+            text-align: center;
+            color: rgb(50, 101, 136);
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 15px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            box-sizing: border-box;
+            color: rgb(20, 120, 206);
+        }
+
+        label{
+            font-weight: bold;
+            color: rgb(15, 15, 15);
+        }
+
+        option{
+            margin: 10px;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            background-color: #234;
+            color: aliceblue;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: #234;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
     
     <div class="container">
 
@@ -37,7 +102,9 @@
                 I agree to the terms and conditions.
             </div>
 
-            <button type="submit">Submit</button> <button type="reset">Reset</button>
+            <br>
+
+            <button type="submit">Submit</button>
 
         </form>
 
